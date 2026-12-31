@@ -1,5 +1,7 @@
 # SiteSnap
 
+[![CI](https://github.com/weide0619/sitesnap/actions/workflows/ci.yml/badge.svg)](https://github.com/weide0619/sitesnap/actions/workflows/ci.yml)
+
 An offline HVAC service report app. A technician can see which of 100 required photos is missing, go straight to the equipment, mark the repair and generate a signed PDF on the device.
 
 [Desktop](docs/desktop.png) · [Phone layout](docs/mobile.png) · [Decisions and acceptance checks](docs/engineering-decisions.md)
