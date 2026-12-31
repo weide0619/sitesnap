@@ -48,3 +48,5 @@ Windows tests use installed Chrome. Linux CI uses Playwright Chromium. The brows
 ## Typography
 
 The bundled Noto Sans SC regular face is instantiated at weight 400 from [Google Fonts](https://github.com/google/fonts/tree/main/ofl/notosanssc). Its SIL Open Font License is in [public/OFL.txt](public/OFL.txt). The interface uses Inter from Fontsource under [its included license](public/Inter-license.txt).
+
+Local verification passed 5 unit tests and 2 browser tests. Each language produced a 26-page PDF under 5 MB. To recover from missing evidence, jump to AC-17, add the missing after photo and reopen the job offline. [Measured output](docs/engineering-decisions.md) · [Architecture](docs/architecture.md)
